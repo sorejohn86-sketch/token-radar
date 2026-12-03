@@ -1,15 +1,19 @@
 <!doctype html>
+<!-- Token Radar dashboard shell.
+     The page itself is almost empty on purpose: app.js builds the whole
+     board from data.js (written beside this file by main.ts), so the HTML
+     only has to mount it and load the two scripts in the right order. -->
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Token Radar: pre-token protocols ranked by implied value</title>
-<link rel="stylesheet" href="app.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Token Radar: pre-token protocols ranked by implied value</title>
+  <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<a class="skip" href="#board">Skip to the board</a>
-<main id="board" tabindex="-1" aria-busy="true"></main>
-<script src="../data.js"></script>
-<script src="app.js"></script>
+  <a class="skip" href="#board">Skip to the board</a>
+  <main id="board" tabindex="-1" aria-busy="true"></main>
+  <script src="../data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
